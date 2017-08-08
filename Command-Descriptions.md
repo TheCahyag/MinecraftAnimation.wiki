@@ -22,6 +22,7 @@
 **-f\<num> (optional):** By specifying this flag you are telling it to start at frame \<num>. If you choose to specify the -f flag, you are required to immediately specify a integer that corresponds to a frame in the given animation. By default this value is 0 as in the first frame of the animation. Execute `/animate <name> frame list` for a list of frames for a given animation. This flag can be used in combination with other flags.  
 **-d\<num> (optional):** By specifying this flag you are assigning the delay between frames. All delays are represented by ticks (there are 20 ticks in a second). If you choose to specify the -d flag, you are required to immediately specify a integer that corresponds to a tick delay. By default this value is set to 20, or one second. This flag can be used in combination with other flags.  
 **-c\<num> (optional):** By specifying this flag you are specifying the number of times the animation will go through all its frames. If you choose to specify the -c flag, you are required to immediately specify a integer that corresponds to the number of cycles the animation will perform. By default the value is -1, or never ending. This flag can be used in combination with other flags.  
+**Description:** This command will start animating a given animation.  
 **Permissions:**
 * animate.start.base
 * animate.start.flag.frame
