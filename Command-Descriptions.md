@@ -32,3 +32,31 @@
 Notes:  
 * At any time `/animate stop <name>` can be executed to stop the animation from playing.
 * Execute `/animate <name> info` to see an animations status (Running, Stopped, Paused).
+
+### `/animate stop <name>`
+**\<name> (required):** The name of the animation  
+**Description:** Stop the given animation from running  
+**Permissions:** animate.stop.base  
+
+### `/animate pause <name>`
+**\<name> (required):** The name of the animation  
+**Description:** Pause the given animation from running  
+**Permissions:** animate.pause.base  
+
+### `/animate <name> info`
+**\<name> (required):** The name of the animation  
+**Description:** Display info for the given animation  
+**Permissions:** animate.info.base  
+
+### `/animate <name> set <pos1|pos2>`
+**\<name> (required):** The name of the animation  
+**<pos1|pos2> (required):** Supply the literal string of "pos1" xor "pos2"  
+**Description:** Set a given animation's boundary corner  
+**Permissions:** animate.set.pos  
+
+### `/animate <name> set <new_name>`
+**\<name> (required):** The current name of the animation  
+**<new_name> (required):** The new name of a given animation  
+**Description:** Set a given animation's reference name  
+**Permissions:** animate.set.pos  
+
