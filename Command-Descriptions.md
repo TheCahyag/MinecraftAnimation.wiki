@@ -61,25 +61,34 @@ Notes:
 **Permissions:** animate.set.pos  
 
 ### `/animate <name> frame create [name]`
-**\<name> (required):** The name of the animation you are creating a frame for
+**\<name> (required):** The name of the animation  
 **[name] (optional):** By giving a name, you have chosen to set the name of a new frame. If you do not specify a name it will be automatically generated. The generated names follow the pattern of 'frame0', 'frame1', 'frame2'...  
 **Description:** Create a new frame for a given animation  
 **Permissions:** animate.frame.create.base  
 
 ### `/animate <name> frame delete <name|num> [-f]`
 **\<name> (required):** The name of the animation  
-**<name|num> (required):**  
+**<name|num> (required):**
 * name: The name of the frame that will be deleted
-* num: Integer that corresponds to a frame in the given animation. 0 is in the first frame of the animation, 1 is the second etc. To see the numbers that correspond to frames execute `/animate <name> frame list`  
-**-f:** Specify this flag to confirm your intention to delete the frame.
+* num: Integer that corresponds to a frame in the given animation. 0 is the first frame of the animation, 1 is the second etc. To see the numbers that correspond to frames execute `/animate <name> frame list`  
+**-f:** Specify this flag to confirm your intention to delete the frame  
 **Description:** Delete a frame that is currently in the given animation  
 **Permissions:** animate.frame.delete.base  
 
 ### `/animate <name> frame display <name|num>`
 **\<name> (required):** The name of the animation  
-**<name|num> (required):** 
+**<name|num> (required):**
 * name: The name of the frame
-* num: Integer that corresponds to a frame in the given animation. 0 is in the first frame of the animation, 1 is the second etc. To see the numbers that correspond to frames execute `/animate <name> frame list`  
-**Description:** Display the contents of a given frame
-**Permissions:** animate.frame.display.base 
+* num: Integer that corresponds to a frame in the given animation. 0 is the first frame of the animation, 1 is the second etc. To see the numbers that correspond to frames execute `/animate <name> frame list`  
+**Description:** Display the contents of a given frame  
+**Permissions:** animate.frame.display.base  
+
+### `/animate <name> frame duplicate <name|num> [num]`
+**\<name> (required):** The name of the animation  
+**<name|num> (required):**
+* name: The name of the frame to duplicate
+* num: Integer that corresponds to a frame in the given animation. 0 is the first frame of the animation, 1 is the second etc. To see the numbers that correspond to frames execute `/animate <name> frame list`
+**[num] (optional):** The position the duplicated frame will take. For example, if you specify the number 5 it will take the place of the frame at index 5 (the sixth frame) and push that frame to index 6 (the seventh frame). If a number is not specified the frame will be added to end of the list of frames.  
+**Description:** Duplicate the contents of a given frame and append it to the frame list or at a specific position  
+**Permissions:** animate.frame.duplicate.base  
 
