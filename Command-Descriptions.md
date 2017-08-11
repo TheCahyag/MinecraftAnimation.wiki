@@ -87,7 +87,7 @@ Notes:
 **\<name> (required):** The name of the animation  
 **<name|num> (required):**
 * name: The name of the frame to duplicate
-* num: Integer that corresponds to a frame in the given animation. 0 is the first frame of the animation, 1 is the second etc. To see the numbers that correspond to frames execute `/animate <name> frame list`
+* num: Integer that corresponds to a frame in the given animation. 0 is the first frame of the animation, 1 is the second etc. To see the numbers that correspond to frames execute `/animate <name> frame list`  
 **[num] (optional):** The position the duplicated frame will take. For example, if you specify the number 5 it will take the place of the frame at index 5 (the sixth frame) and push that frame to index 6 (the seventh frame). If a number is not specified the frame will be added to end of the list of frames.  
 **Description:** Duplicate the contents of a given frame and append it to the frame list or at a specific position  
 **Permissions:** animate.frame.duplicate.base  
