@@ -3,7 +3,7 @@
 **Description:** This command will create a new animation. See all of your current animations by executing `/animate list`.  
 **Permissions:** animate.create.base  
 
-### `/animate delete <name> -f`
+### `/animate delete <name> [-f]`
 **\<name> (required):** The name of the animation  
 **-f:** Specify this flag to confirm your intention to delete the animation.  
 **Description:** This command will delete a animation. See all of your current animations by executing `/animate list`.  
@@ -59,4 +59,27 @@ Notes:
 **<new_name> (required):** The new name of a given animation  
 **Description:** Set a given animation's reference name  
 **Permissions:** animate.set.pos  
+
+### `/animate <name> frame create [name]`
+**\<name> (required):** The name of the animation you are creating a frame for
+**[name] (optional):** By giving a name, you have chosen to set the name of a new frame. If you do not specify a name it will be automatically generated. The generated names follow the pattern of 'frame0', 'frame1', 'frame2'...  
+**Description:** Create a new frame for a given animation  
+**Permissions:** animate.frame.create.base  
+
+### `/animate <name> frame delete <name|num> [-f]`
+**\<name> (required):** The name of the animation  
+**<name|num> (required):**  
+* name: The name of the frame that will be deleted
+* num: Integer that corresponds to a frame in the given animation. 0 is in the first frame of the animation, 1 is the second etc. To see the numbers that correspond to frames execute `/animate <name> frame list`  
+**-f:** Specify this flag to confirm your intention to delete the frame.
+**Description:** Delete a frame that is currently in the given animation  
+**Permissions:** animate.frame.delete.base  
+
+### `/animate <name> frame display <name|num>`
+**\<name> (required):** The name of the animation  
+**<name|num> (required):** 
+* name: The name of the frame
+* num: Integer that corresponds to a frame in the given animation. 0 is in the first frame of the animation, 1 is the second etc. To see the numbers that correspond to frames execute `/animate <name> frame list`  
+**Description:** Display the contents of a given frame
+**Permissions:** animate.frame.display.base 
 
