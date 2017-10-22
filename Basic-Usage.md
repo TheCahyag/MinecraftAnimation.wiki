@@ -23,8 +23,11 @@ Create a wall of white wool measuring 5 blocks wide, 3 blocks high and 1 block d
 ![alt text](https://i.imgur.com/hFt5CoR.png "Blank canvas")  
 Now to set the two corners of the animation. For the first one, you will need to stand in the bottom corner and run `/animate moving-arrow set pos1`. (See picture below, indicating where you should stand for setting the first corner)  
 ![alt text](https://i.imgur.com/eKGjUjZ.png "Corner 1")  
-The second corner is no different, stand in the opposite corner as you did in corner 1 and run `/animate moving-arrow set pos2'. (See picture below, indicating where you should stand for setting the second corner)  
+The second corner is no different, stand in the opposite corner as you did in corner 1 and run `/animate moving-arrow set pos2`. (See picture below, indicating where you should stand for setting the second corner)  
 ![alt text](https://i.imgur.com/Ik4eyfH.png "Corner 2")  
+Now if you look at the animation's info you will see the two corners linked to an x,y,z coordinate.
+![alt text](https://i.imgur.com/ySYYnZ5.png "Animation info after setting corners")  
+Now the animation is initialized and we can add frames.
 ### Adding Frames to your Animation
 
 ## Limitations in 0.1.0
