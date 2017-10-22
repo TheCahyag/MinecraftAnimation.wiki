@@ -1,5 +1,6 @@
 ### The following is an overview of the commands
 #### Click on any of the commands to learn more specific details.
+These commands can be viewed anytime in-game with /animate help  
 
 /animate create \<name>  
 /animate delete \<name> -f  
