@@ -29,7 +29,7 @@ Now if you look at the animation's info you will see the two corners linked to a
 ![alt text](https://i.imgur.com/ySYYnZ5.png "Animation info after setting corners")  
 Now the animation is initialized and we can add frames.
 ### Adding Frames to your Animation
-
+WIP
 ## Limitations in 0.1.0
 With the way I'm serializing and unserializing data there is a problem when I un-serialize data that is over 4096 chars long. Anything shorter then this works fine. What this means for you is that the animations you can create are severely limited. I have been able to run a small 1x3x5 animation with 5 frames and not had any problems. If you receive a "Mark Invalid" exception in the console, that means you have exceeded 4096 chars worth of data. **Therefore animations must be small**.  
   
