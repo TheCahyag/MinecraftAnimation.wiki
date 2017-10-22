@@ -3,7 +3,15 @@ This guide will run you through the basic usage that is required for creating an
 Let us start with something simple like the following:  
 ![alt text](https://i.imgur.com/EamDgXw.gif "An arrow moving across a plane")  
 
-First, create the animation: `/animate create moving-arrow`  
-You can see all the animations you have created with `/animate list`. The Animations plugin was designed such that typing commands should be far and few between. Most of what you will need to do will be done through clicking on text in the chat (look for the italics text). For example, you can click on 'moving-arrow', the name of the animation, to view its properties.
+### Creating and Initializing the Animation
+First, create the animation `/animate create moving-arrow`  
+  
+You can see all the animations you have created with `/animate list`.  
+The Animations plugin was designed such that typing commands should be far and few between. Most of what you will need to do will be done through clicking on text in the chat (look for the italics text). For example, you can click on 'moving-arrow', the name of the animation, to view its properties.  
+You should be prompted with this:
+![alt text](https://i.imgur.com/jBrL5y7.png "Animation info")  
 
-### Limitations in 0.1.0
+## Limitations in 0.1.0
+With the way I'm serializing and unserializing data there is a problem when I un-serialize data that is over 4096 chars long. Anything shorter then this works fine. What this means for you is that the animations you can create are severely limited. I have been able to run a small 1x3x5 animation with 5 frames and not had any problems. If you receive a "Mark Invalid" exception in the console, that means you have exceeded 4096 chars worth of data. **Therefore animations must be small**.  
+  
+A lot of the command flags (and some entire commands) aren't specified properly and therefore don't work. All commands mentioned in this usage guide are functional.
