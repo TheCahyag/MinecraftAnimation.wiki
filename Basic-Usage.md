@@ -19,8 +19,12 @@ You should be prompted with this:
 Lastly, on the bottom is your command bar, a number of buttons that can be clicked on to run relevant commands.  
 
 Before we can start added frames to the animation you must first set the bounds of the animation. For now, it will be easier to set the bounds after creating the canvas we will be working with.  
-Create a wall of white wool measuring 5 blocks wide, 3 blocks high and 1 block deep (like the example from the top)  
-
+Create a wall of white wool measuring 5 blocks wide, 3 blocks high and 1 block deep (like the example from the top) which should look something like this:  
+![alt text](https://i.imgur.com/hFt5CoR.png "Blank canvas")  
+Now to set the two corners of the animation. For the first one, you will need to stand in the bottom corner and run `/animate moving-arrow set pos1`. (See picture below, indicating where you should stand for setting the first corner)  
+![alt text](https://i.imgur.com/eKGjUjZ.png "Corner 1")  
+The second corner is no different, stand in the opposite corner as you did in corner 1 and run `/animate moving-arrow set pos2'. (See picture below, indicating where you should stand for setting the second corner)  
+![alt text](https://i.imgur.com/Ik4eyfH.png "Corner 2")  
 ### Adding Frames to your Animation
 
 ## Limitations in 0.1.0
