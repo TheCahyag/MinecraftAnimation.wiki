@@ -8,7 +8,7 @@ These commands can be viewed anytime in-game with /animate help
 /animate list  
 /animate start \<name> -f \<num> -d \<num> -c \<num>  
 /animate stop \<name>  
-/animate stopall -f (Must be ran in console)
+/animate stopall -f (Must be ran in console)  
 /animate pause \<name>  
 /animate \<name> info  
 /animate \<name> set <pos1|pos2>  
