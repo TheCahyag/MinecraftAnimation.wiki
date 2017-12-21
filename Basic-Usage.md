@@ -30,9 +30,21 @@ Now if you look at the animation's info you will see the two corners linked to a
 Now the animation is initialized and we can add frames.
 ### Adding Frames to your Animation
 There are two ways to append frames to your animation:
-1. Type `/animate list` and next to your animation is a [CREATE FRAME] button. You are able to click that once to add one frame, or multiple times to add multiple frames.
-2. fdafds
-## Limitations in 0.1.3
+1. Run `/animate list` and next to your animation is a [CREATE FRAME] button. You are able to click that once to add one frame, or multiple times to add multiple frames.
+2. While viewing your animation's info, there is a button, [FRAMES], this will direct you to the list of frames that are in this animation. Here a [CREATE FRAME] button also exists whose functionality is the same as above.
 
+For our example animation, we will need five frames.
+
+#### Viewing Individual Frames
+To view all of your frames you have created, run `/animate list` and click the [LIST FRAMES] button. Here you will see all the frames you have associated with the given animation.  
   
-A lot of the command flags (and some entire commands) aren't specified properly and therefore don't work. All commands mentioned in this usage guide are functional.
+[Insert picture of frame list]  
+  
+Each line displays the index of the frame followed by the name of the frame. To view information on a specific frame you can click on the *italicized frame name*.  
+  
+[Insert picture of frame info]  
+  
+
+
+
+## Limitations in 0.1.3
