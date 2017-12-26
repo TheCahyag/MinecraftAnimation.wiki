@@ -34,7 +34,9 @@ There are two ways to append frames to your animation:
 2. While viewing your animation's info, there is a button, [FRAMES], this will direct you to the list of frames that are in this animation. Here a [CREATE FRAME] button also exists whose functionality is the same as above.
 
 Adding frames will create a blank frame and will need to be updated with the content from our canvas.  
-For our example animation, we will need five frames.
+For our example animation, we will need to add five frames:
+![alt text](https://i.imgur.com/VdWwHqt.png "Creating five frames and showing the list of frames")
+
 
 ### Viewing Individual Frames
 To view all of your frames you have created, run `/animate list` and click the [LIST FRAMES] button. Here you will see all the frames you have associated with the given animation.  
