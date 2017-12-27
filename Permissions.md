@@ -1,3 +1,4 @@
+## Needed to make animations:
 ANIMATION_BASE               = "animate.base"  
 ANIMATION_CREATE             = "animate.create.base"  
 ANIMATION_DELETE             = "animate.delete.base"  
@@ -22,7 +23,7 @@ FRAME_DUPLICATE              = "animate.frame.duplicate.base"
 FRAME_LIST                   = "animate.frame.list.base"  
 FRAME_UPDATE                 = "animate.frame.update.base"  
                                                                
-                                                               
+## Not needed to make animations:
 STOP_ALL_ANIMATIONS          = "animate.admin.stopall"  
 LIST_RUNNING_ANIMAITONS      = "animate.admin.listall"  
 FORCE_STOP_ANIMATION         = "animate.admin.forcestop"  
