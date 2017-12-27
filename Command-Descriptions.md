@@ -92,3 +92,5 @@ Notes:
 **Description:** Duplicate the contents of a given frame and append it to the frame list or at a specific position  
 **Permissions:** animate.frame.duplicate.base  
 
+.. I still have a few commands to add. **(WIP)**
+
