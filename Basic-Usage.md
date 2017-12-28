@@ -47,7 +47,18 @@ To view all of your frames you have created, run `/animate list` and click the [
   
 Each line displays the index of the frame followed by the name of the frame. To view information on a specific frame you can click on the *italicized frame name*.  
   
-[Insert picture of frame info]  
+![alt text](https://i.imgur.com/D44n0qe.png "Frame0 info")  
+
+The frame info displays:  
+'Name' the name of the frame  
+'Not air blocks' the number of blocks in the animation that aren't air, nil tells you that the frame hasn't been updated yet  
+'Volume' the total number of blocks the frame covers  
+  
+The buttons on the bottom have the following actions:  
+**[ANIMATION]** Shows the animation's info  
+**[DISPLAY]** Display the contents of the frame  
+**[DUPLICATE]** Make a copy of the given frame and insert it after the frame you are duplicating  
+**[UPDATE]** Update the frame's content with what is currently present in the world  
   
 Next, we will need to add some life to the frames.
 
