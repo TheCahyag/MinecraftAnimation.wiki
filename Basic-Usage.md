@@ -63,14 +63,17 @@ The buttons on the bottom have the following actions:
 Next, we will need to add some life to the frames.
 
 ### Initializing and Updating Frames
-todo  
-#### Duplicating Frames
-todo  
+Before we set the content of the frame, we need to manipulate the frame in-game. Meaning we have to edit our canvas to look like this:
+![alt text](https://i.imgur.com/EWcW4Ry.png "frame0")
+Now, to set the content of a frame pull up the frame info for frame0 and hit [UPDATE]. After you hit [UPDATE] it will tell you that `'frame0' has been updated`. Now you will need to set the other [four frames](https://imgur.com/a/XQNai).  
+
 ### Animation Functions
-todo  
-starting  
-stopping  
-pausing  
+Once you have set all the frames of a given animation, there are three actions you can perform on the animation: Starting, Stopping and Pausing. All of these actions can be viewed by pulling up the Animation's info.    
+**Starting:** Start the given animation with the previously set settings.
+**Stopping:** Stop the animation and display the first frame.
+**Pausing:** Stop the animation on the current frame it was playing.
+
+If you hit `start` on the animation we have created it will play with 20 tick (or 1 second) gaps in between each frame. The three settings that can be changed are the frame delay, the start frame, and the number of cycles to complete. These can be changed by starting the animation with the start command: [`/animate start <name> -d # -f # -c #`](https://github.com/TheCahyag/MinecraftAnimation/wiki/Command-Descriptions#animate-start-name--fnum--dnum--cnum)
   
 #### Playback Settings
 todo  
