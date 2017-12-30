@@ -73,7 +73,6 @@ Once you have set all the frames of a given animation, there are three actions y
 **Stopping:** Stop the animation and display the first frame.
 **Pausing:** Stop the animation on the current frame it was playing.
 
-If you hit `start` on the animation we have created it will play with 20 tick (or 1 second) gaps in between each frame. The three settings that can be changed are the frame delay, the start frame, and the number of cycles to complete. These can be changed by starting the animation with the start command: [`/animate start <name> -d # -f # -c #`](https://github.com/TheCahyag/MinecraftAnimation/wiki/Command-Descriptions#animate-start-name--fnum--dnum--cnum)
+If you hit `start` on the animation we have created it will play with 20 tick (or 1 second) gaps in between each frame. The three settings that can be changed are the frame delay, the start frame, and the number of cycles to complete. These can be changed by starting the animation with the start command: [`/animate start <name> -d # -f # -c #`](https://github.com/TheCahyag/MinecraftAnimation/wiki/Command-Descriptions#animate-start-name--fnum--dnum--cnum)  
   
-#### Playback Settings
-todo  
+And that's it! You are now ready to bring things to life in Minecraft using Animations.
