@@ -7,7 +7,7 @@ Let us start with something simple like the following:
 First, create the animation `/animate create moving-arrow`  
   
 You can see all the animations **you** have created with `/animate list`.  
-The Animations plugin was designed such that typing commands should be far and few between. Most of what you will need to do will be done by clicking on buttons in the chat (look for the italic text). For example, you can click on 'moving-arrow', the name of the animation, to view information about it.  
+The Animations plugin was designed such that typing commands should be far and few between. Most of what you will need to do will be done by clicking on buttons in the chat (look for the italic text). From `/animate list`, you can click on 'moving-arrow', the name of the animation, to view information about it.  
 You are prompted with this:
 ![alt text](https://i.imgur.com/jBrL5y7.png "Animation info")  
 '# of Frames' refer to the number of frames currently associated with the animation.  
