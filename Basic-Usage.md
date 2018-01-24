@@ -1,4 +1,4 @@
-This guide will run you through the basic usage that is required for creating an animation in version 0.2.x.  
+This guide will run you through the basic usage that is required for creating an animation in version 0.3.x.  
   
 Let us start with something simple like the following:  
 ![alt text](https://i.imgur.com/EamDgXw.gif "An arrow moving across a plane")  
