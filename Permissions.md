@@ -1,3 +1,4 @@
+I know, this is pretty bad (wip)
 ## Needed to make animations:
 ANIMATION_BASE               = "animate.base"  
 ANIMATION_CREATE             = "animate.create.base"  
