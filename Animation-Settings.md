@@ -54,8 +54,3 @@ Changing the cycles will change the number of times an animation will play befor
 #### Constraints/Other notes:
 * The cycle value must be greater than or equal to -1
 * 0 is allowed, but has no practical purpose
-
-
-
-
-todo, in progress
