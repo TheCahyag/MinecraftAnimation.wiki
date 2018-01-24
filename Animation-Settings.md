@@ -10,7 +10,7 @@ There are three permission nodes that allow a user to change each individual set
 * `animate.setting.frame` - Change the frame start index setting
 * `animate.setting.cycles` - Change the cycles setting
 
-or `animate.setting.*` for being able to change all settings.
+or `animate.setting.*` to change all settings.
 
 ## Changing settings
 Changing any of the settings are done through the [SETTINGS] button on the animation info screen.  
@@ -18,9 +18,9 @@ Changing any of the settings are done through the [SETTINGS] button on the anima
 Clicking the [SETTINGS] button reveals four options:  
 ![alt text](https://i.imgur.com/ZfUQHJ5.png "Settings bar")
 [ANIMATIONS]: return to the animation's info page  
-[FRAME DELAY]: show buttons to change an animation's frame delay  
-[CYCLES]: show buttons to change an animation's cycle value  
-[START FRAME]: show buttons to change an animation's start frame  
+[FRAME DELAY]: button bar to change an animation's frame delay  
+[CYCLES]: button bar to change an animation's cycle value  
+[START FRAME]: button bar to change an animation's start frame  
 ## Frame delay
 Altering the frame delay changes the number of ticks that are between each frame. Currently, the delay is a master delay, meaning that the delay between frames will apply to every frame in the same way. (As opposed to a different delay for each frame)  
 ![alt text](https://i.imgur.com/zgnoa1y.png "Frame delay settings bar")
