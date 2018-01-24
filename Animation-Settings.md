@@ -24,8 +24,17 @@ Clicking the [SETTINGS] button reveals four options:
 ## Frame delay
 Altering the frame delay changes the number of ticks that are between each frame. Currently, the delay is a master delay, meaning that the delay between frames will apply to every frame in the same way. (As opposed to a different delay for each frame)  
 ![alt text](https://i.imgur.com/zgnoa1y.png "Frame delay settings bar")  
-
+Keep in mind that 20 ticks are equivalent to 1 second.  
+[-10]: Decrement the frame delay by 10 ticks  
+[-1]:  Decrement the frame delay by 1 ticks  
+[20]:  Set the frame delay to 20 ticks  
+[+1]:  Increment the frame delay by 1 ticks  
+[+10]: Increment the frame delay by 10 ticks  
+  
 The closer the delay is to zero, the faster the animation will play.
+#### Constraints/Other notes:
+* The delay must be greater than 0
+* A Delay of 1 tick can be buggy at times and is not recommended
 
 ## Frame start index
 
