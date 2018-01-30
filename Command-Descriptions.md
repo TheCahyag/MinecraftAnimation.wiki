@@ -1,5 +1,12 @@
-Manually typing commands should be far and few between. Utilizing the Animations UI will allow you to make all alterations one might need, but for the advanced users, a command list may be advantageous. This isn't a complete list, but I intend it to be one in the future (still working on this).
----
+Manually typing commands should be far and few between. Utilizing the Animations UI will allow you to make all alterations one might need, but for the advanced users, a command list may be advantageous. This isn't a complete list, but I intend it to be one in the future (still working on this).  
+  
+For most uses the only commands that you will need to know are the following:
+* `/animate create <name>`
+* `/animate <name> set <pos1|pos2>`
+* `/animate list`
+
+## Command Descriptions:
+
 ### `/animate create <name>`
 **\<name> (required):** The name of the new animation  
 **Description:** This command will create a new animation. See all of your current animations by executing `/animate list`.  
