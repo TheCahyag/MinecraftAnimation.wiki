@@ -18,7 +18,7 @@ You are prompted with this:
 'Cycles to Complete' how many times the animation will loop until it stops (-1 for infinite).  
 Lastly, on the bottom is your command bar, a number of buttons that can be clicked on to run relevant commands.  
 
-Before we can start added frames to the animation you must first set the bounds of the animation. For now, it will be easier to set the bounds after creating the canvas we will be working with.  
+Before we can start adding frames to the animation you must first set the bounds of the animation. For now, it will be easier to set the bounds after creating the canvas we will be working with.  
 Create a wall of white wool measuring 5 blocks wide, 3 blocks high and 1 block deep (like the example from the top) which should look something like this:  
 ![alt text](https://i.imgur.com/hFt5CoR.png "Blank canvas")  
 Now to set the two corners of the animation. For the first one, you will need to stand in the bottom corner and run `/animate moving-arrow set pos1`. (See picture below, indicating where you should stand for setting the first corner)  
